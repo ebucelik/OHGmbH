@@ -12,7 +12,7 @@ export default function ContactComponent() {
 
     return <div>
         <FormComponent children={
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-15">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-10">
                 <div>
                     <FormInput
                         id={FormType.salutation}
@@ -40,6 +40,7 @@ export default function ContactComponent() {
                         type={InputType.text}
                         required={required}
                         title={FormType.firstname}
+                        placeholder="zB.: Max"
                     />
                 </div>
                 <div>
@@ -48,6 +49,7 @@ export default function ContactComponent() {
                         type={InputType.text}
                         required={required}
                         title={FormType.lastname}
+                        placeholder="zB.: Mustermann"
                     />
                 </div>
                 <div>
@@ -64,7 +66,7 @@ export default function ContactComponent() {
                         type={InputType.number}
                         required={required}
                         title={FormType.postalCode}
-                        placeholder="zB.: 2500"
+                        placeholder="zB.: 1020"
                     />
                 </div>
                 <div>
@@ -73,7 +75,7 @@ export default function ContactComponent() {
                         type={InputType.text}
                         required={required}
                         title={FormType.city}
-                        placeholder="zB.: Baden"
+                        placeholder="zB.: Wien"
                     />
                 </div>
                 <div>

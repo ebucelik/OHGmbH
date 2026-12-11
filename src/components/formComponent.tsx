@@ -115,14 +115,14 @@ export default function FormComponent(
                     : emailSentInfo.show
                         ? emailSentNotification()
                         : <div>
-                            <div className="text-lg flex flex-col gap-2">
-                                <div className="p-5">
+                            <div className="text-lg flex flex-col gap-5 sm:gap-10">
+                                <div>
                                     {
                                         children
                                     }
                                 </div>
-                                <div className="flex flex-row justify-end">
-                                    <Button text={'Absenden'} isSubmit={true} isPrimary={true} className={`text-white w-30 lg:text-lg`} />
+                                <div className="flex flex-row justify-start">
+                                    <Button text={'Absenden'} isSubmit={true} isPrimary={true} className={`text-white w-30 text-lg xl:text-xl`} />
                                 </div>
                             </div>
                         </div>

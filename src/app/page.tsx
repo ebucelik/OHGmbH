@@ -136,7 +136,7 @@ export default function Home() {
         <div className="relative">
             <div className="relative text-center overflow-hidden">
                 <video preload="metadata" poster="/intro-poster.webp" className="-z-10 overflow-hidden object-cover h-screen sm:h-screen w-full fade-in-1s"
-                       autoPlay loop muted playsInline>
+                    autoPlay loop muted playsInline>
                     <source v-if="loadedVideo" src="/intro.mp4" type="video/mp4" />
                 </video>
 
@@ -145,29 +145,29 @@ export default function Home() {
                         <span className="text-black">OH</span> <span className="text-appPrimary">GmbH</span>
                     </div>
                     <span className={`${archivo.className} flex text-2xl sm:text-5xl text-appPrimary`}>
-            <div className="window">
-              <div className="flex flex-col window-inner overflow-hidden">
-                <div className="pb-1">
-                  Versicherungen
-                </div>
-                <div className="pb-1">
-                  Finanzierungen
-                </div>
-                <div className="pb-1">
-                  Vermögensaufbau
-                </div>
-                <div aria-hidden className="pb-1">
-                  Versicherungen
-                </div>
-                <div aria-hidden className="pb-1">
-                  Finanzierungen
-                </div>
-                <div aria-hidden className="pb-1">
-                  Vermögensaufbau
-                </div>
-              </div>
-            </div>
-          </span>
+                        <div className="window">
+                            <div className="flex flex-col window-inner overflow-hidden">
+                                <div className="pb-1">
+                                    Versicherungen
+                                </div>
+                                <div className="pb-1">
+                                    Finanzierungen
+                                </div>
+                                <div className="pb-1">
+                                    Vermögensaufbau
+                                </div>
+                                <div aria-hidden className="pb-1">
+                                    Versicherungen
+                                </div>
+                                <div aria-hidden className="pb-1">
+                                    Finanzierungen
+                                </div>
+                                <div aria-hidden className="pb-1">
+                                    Vermögensaufbau
+                                </div>
+                            </div>
+                        </div>
+                    </span>
 
                     <PromptInput />
                 </div>
@@ -306,7 +306,7 @@ export default function Home() {
                 </div>
 
                 <div className="flex flex-row place-content-center">
-                    <div className="grid sm:grid-cols-2 mt-15 gap-5 sm:gap-15 sm:w-[70%]">
+                    <div className="grid sm:grid-cols-2 mt-15 gap-5 sm:gap-10 sm:w-[90%]">
                         {fields.map((field) => (
                             <motion.div
                                 key={field.title}
@@ -380,57 +380,57 @@ export default function Home() {
                 // Statistics
             }
             < div className="w-full bg-appPrimary text-white text-center">
-            <div className={`${defaultPadding} flex flex-col gap-15 sm:gap-20`}>
-                <div className="flex flex-col mt-30 sm:flex-row gap-10 sm:gap-30 text-center justify-center">
-                    <div>
-                        <CountUpComponent
-                            countEnd={142}
-                            className="text-4xl sm:text-7xl font-bold"
-                        />
+                <div className={`${defaultPadding} flex flex-col gap-15 sm:gap-20`}>
+                    <div className="flex flex-col mt-30 sm:flex-row gap-10 sm:gap-30 text-center justify-center">
                         <div>
-                            Zufriedene Kunden
+                            <CountUpComponent
+                                countEnd={142}
+                                className="text-4xl sm:text-7xl font-bold"
+                            />
+                            <div>
+                                Zufriedene Kunden
+                            </div>
+                        </div>
+                        <div>
+                            <CountUpComponent
+                                countEnd={212}
+                                className="text-4xl sm:text-7xl font-bold"
+                            />
+                            <div>
+                                Abgeschlossene Versicherungen
+                            </div>
+                        </div>
+                        <div>
+                            <CountUpComponent
+                                countEnd={53}
+                                className="text-4xl sm:text-7xl font-bold"
+                            />
+                            <div>
+                                Finanzierungen
+                            </div>
+                        </div>
+                        <div>
+                            <CountUpComponent
+                                countEnd={30}
+                                className="text-4xl sm:text-7xl font-bold"
+                            />
+                            <div>
+                                Partner
+                            </div>
                         </div>
                     </div>
                     <div>
-                        <CountUpComponent
-                            countEnd={212}
-                            className="text-4xl sm:text-7xl font-bold"
-                        />
-                        <div>
-                            Abgeschlossene Versicherungen
+                        <div className="text-xl sm:text-3xl sm:pb-5">
+                            Unsere Zahlen sprechen Fakten.
+                        </div>
+                        <div className="text-2xl sm:text-5xl font-bold">
+                            Sprechen Sie mit uns.
                         </div>
                     </div>
-                    <div>
-                        <CountUpComponent
-                            countEnd={53}
-                            className="text-4xl sm:text-7xl font-bold"
-                        />
-                        <div>
-                            Finanzierungen
-                        </div>
-                    </div>
-                    <div>
-                        <CountUpComponent
-                            countEnd={30}
-                            className="text-4xl sm:text-7xl font-bold"
-                        />
-                        <div>
-                            Partner
-                        </div>
+                    <div className="flex flex-row place-content-center">
+                        <Button text={"Jetzt Termin anfragen"} iconName="hugeicons:appointment-01" isPrimary={true} className="text-black bg-white" href="/contact" />
                     </div>
                 </div>
-                <div>
-                    <div className="text-xl sm:text-3xl sm:pb-5">
-                        Unsere Zahlen sprechen Fakten.
-                    </div>
-                    <div className="text-2xl sm:text-5xl font-bold">
-                        Sprechen Sie mit uns.
-                    </div>
-                </div>
-                <div className="flex flex-row place-content-center">
-                    <Button text={"Jetzt Termin anfragen"} iconName="hugeicons:appointment-01" isPrimary={true} className="text-black bg-white" href="/contact" />
-                </div>
-            </div>
             </div >
 
             {
