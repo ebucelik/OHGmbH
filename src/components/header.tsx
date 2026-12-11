@@ -36,10 +36,10 @@ const solutionSections: MegaSection[] = [
             {
                 title: "Sicherheit",
                 links: [
-                    { label: "Krankenversicherung", href: "/info" },
-                    { label: "Berufsunfähigkeit", href: "/info" },
+                    { label: "Krankenversicherung", href: "/insurance/health" },
+                    { label: "Berufsunfähigkeit", href: "/insurance/disability" },
                     { label: "Unfall", href: "/insurance/accident" },
-                    { label: "Ableben", href: "/info" },
+                    { label: "Ableben", href: "/insurance/life" },
                 ],
             },
             {
@@ -77,9 +77,9 @@ const solutionSections: MegaSection[] = [
         groups: [
             {
                 links: [
-                    { label: "Tarifvergleich", href: "/info" },
-                    { label: "Wechsel des Anbieters", href: "/info" },
-                    { label: "Öko-Tarife", href: "/info" },
+                    { label: "Tarifvergleich", href: "/energy/compare" },
+                    { label: "Wechsel des Anbieters", href: "/energy/switch" },
+                    { label: "Öko-Tarife", href: "/energy/eco" },
                 ],
             },
         ],

@@ -10,9 +10,11 @@ export interface FormState {
 
 export default function FormComponent(
     {
-        children
+        children,
+        order = 'Termin'
     }: {
-        children: ReactNode
+        children: ReactNode,
+        order?: string
     }
 ) {
     const [isLoading, setIsLoading] = useState(false)
@@ -33,7 +35,7 @@ export default function FormComponent(
     async function sendEmailRequest(): Promise<Response> {
         return await fetch('/api/general', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'order': 'Termin' },
+            headers: { 'Content-Type': 'application/json', 'order': order },
             body: JSON.stringify(formState)
         })
     }
