@@ -1,8 +1,8 @@
-import {Icon} from "@iconify/react";
+import { Icon } from "@iconify/react";
 import Image from "next/image";
 import Link from "next/link";
-import {defaultPadding} from "../../shared/style";
-import {archivo} from "../layout";
+import { defaultPadding } from "../../shared/style";
+import { archivo } from "../layout";
 
 const teamMembers = [
     {
@@ -64,7 +64,7 @@ export default function Team() {
                     {teamMembers.map((member) => (
                         <div
                             key={member.name}
-                            className="group relative w-full sm:w-1/3 bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300"
+                            className="group relative w-full sm:w-2/3 bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300"
                         >
                             {/* Bild */}
                             <div className="relative aspect-square overflow-hidden bg-gray-100">
@@ -89,8 +89,8 @@ export default function Team() {
                                     <div className="flex flex-col">
                                         {member.certifications.map((certification) => (
                                             <div key={certification}
-                                                 className="flex text-xs sm:text-lg items-center gap-2 text-gray-700">
-                                                <Icon icon="ph:seal-check-fill" className="h-5 w-5 text-appPrimary"/>
+                                                className="flex text-xs sm:text-lg items-center gap-2 text-gray-700">
+                                                <Icon icon="ph:seal-check-fill" className="h-5 w-5 text-appPrimary" />
                                                 {certification}
                                             </div>
                                         ))}
@@ -106,7 +106,7 @@ export default function Team() {
                                         aria-label="E-Mail"
                                     >
                                         <div className="flex flex-row gap-1 place-items-center">
-                                            <Icon icon="material-symbols:mail" className="h-5 w-5"/>
+                                            <Icon icon="material-symbols:mail" className="h-5 w-5" />
                                             <div>
                                                 {member.email}
                                             </div>
@@ -119,7 +119,7 @@ export default function Team() {
                                         aria-label="Telefonnummer"
                                     >
                                         <div className="flex flex-row gap-1 place-items-center">
-                                            <Icon icon="mdi:phone" className="h-5 w-5"/>
+                                            <Icon icon="mdi:phone" className="h-5 w-5" />
                                             <div>
                                                 {member.phone}
                                             </div>
@@ -133,7 +133,7 @@ export default function Team() {
                                         aria-label="LinkedIn"
                                     >
                                         <div className="flex flex-row gap-1 place-items-center">
-                                            <Icon icon="mdi:linkedin" className="h-5 w-5"/>
+                                            <Icon icon="mdi:linkedin" className="h-5 w-5" />
                                             <div>
                                                 LinkedIn
                                             </div>
