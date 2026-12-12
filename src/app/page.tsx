@@ -178,6 +178,7 @@ export default function Home() {
                 transition={{ duration: 0.5, ease: "circOut" }}
                 initial={{ scale: 0, opacity: 0 }}
                 whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
                 className="pt-25"
             >
                 <div className="flex flex-col p-6 sm:p-10 mx-auto max-w-6xl px-3 sm:px-5 gap-5">
@@ -241,6 +242,7 @@ export default function Home() {
                 transition={{ duration: 0.5, ease: "circOut" }}
                 initial={{ scale: 0, opacity: 0 }}
                 whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
                 className="pt-25"
             >
                 <div className="flex flex-col p-6 sm:p-10 mx-auto max-w-6xl px-3 sm:px-5 gap-5">
@@ -313,6 +315,7 @@ export default function Home() {
                                 transition={{ duration: 0.5, ease: "circOut" }}
                                 initial={{ opacity: 0, scale: 0 }}
                                 whileInView={{ opacity: 1, scale: 1 }}
+                                viewport={{ once: true }}
                                 className="group flex flex-col bg-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.06)] border border-black/5 overflow-hidden transition-shadow duration-300 hover:shadow-[0_12px_40px_rgba(0,0,0,0.12)]"
                             >
                                 <div className="relative h-40 sm:h-48 overflow-hidden">
