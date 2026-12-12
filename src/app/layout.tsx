@@ -9,8 +9,25 @@ export const radley = Radley({ weight: '400' });
 export const archivo = Archivo_Black({ weight: '400' })
 
 export const metadata: Metadata = {
-  title: "OH GmbH - Versicherungsmakler & Vermögensberater",
-  description: "Ihre Sicherheit in guten Händen mit der Otto Holzmann GmbH.",
+  metadataBase: new URL("https://oh-gmbh.at"),
+  title: "OH GmbH | Versicherungen, Finanzierung & Vermögensberatung",
+  description: "Unabhängige Beratung zu Versicherungen, Finanzierungen, Vermögensaufbau und Energie bei der OH GmbH in Enzesfeld-Lindabrunn.",
+  openGraph: {
+    type: "website",
+    locale: "de_AT",
+    siteName: "OH GmbH",
+    images: [
+      {
+        url: "/intro-poster.webp",
+        width: 1920,
+        height: 1080,
+        alt: "OH GmbH",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
   manifest: "/manifest.json",
 };
 
@@ -20,7 +37,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="de-AT">
       <head>
         <meta name="apple-mobile-web-app-title" content="OH-GmbH" />
         <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
