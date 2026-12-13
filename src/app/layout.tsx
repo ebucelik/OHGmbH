@@ -69,6 +69,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png" />
         <link rel="apple-touch-icon" sizes="167x167" href="/apple-icon-167x167.png" />
         <link rel="apple-touch-icon" sizes="256x256" href="/apple-touch-icon.png" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
         <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
       </head>
       <body
